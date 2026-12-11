@@ -4,7 +4,6 @@
 - 🚀 Software Engineer with ~3 years of production experience across **D. E. Shaw & Co.**, **DevRev**, and **BNP Paribas**
 - 🛠️ Building high-throughput distributed systems, self-verifying release automation, and production RAG/LLM workflows in **Java, Python, Go, TypeScript, Kafka, AWS & Kubernetes**
 - 🎓 B.Tech in Computer Science (**Gold Medalist**, 9.68 CGPA) from Amrita Vishwa Vidyapeetham | 3 IEEE Publications
-- 🌐 Check out my portfolio [here](https://aniket126.github.io/portfolio/johndoe/public_html/index.html)
 - 🤝 Open to collaborating on backend infrastructure, developer tooling, and applied AI projects
 - 🙃 Fun fact: **I laugh obnoxiously when I am not supposed to**
 - 📫 Reach me at **mishraaniket522@gmail.com** | Pronouns: He/Him/His
