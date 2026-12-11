@@ -1,14 +1,13 @@
 <h1 align="center">Hi 👋, I'm Aniket Mishra</h1>
-<h3 align="center">A passionate learner from India.</h3>
+<h3 align="center">Software Engineer | Distributed Systems, Backend & Applied AI</h3>
 
-
-
-- I'm currently a student of Amrita Vishwa Vidyapeetham, Amrita School Of Engineering, Chennai.
-- Coordinator [@cognizance](https://github.com/cognizance-amrita)
-- Checkout me out [here](https://aniket126.github.io/portfolio/johndoe/public_html/index.html)
-- I collaborate to open source projects that suits my skills
-- Fun fact **I laugh obnoxiously when I am not supposed to** 🙃
-- Pronouns:- He/Him
+- 🚀 Software Engineer with ~3 years of production experience across **D. E. Shaw & Co.**, **DevRev**, and **BNP Paribas**
+- 🛠️ Building high-throughput distributed systems, self-verifying release automation, and production RAG/LLM workflows in **Java, Python, Go, TypeScript, Kafka, AWS & Kubernetes**
+- 🎓 B.Tech in Computer Science (**Gold Medalist**, 9.68 CGPA) from Amrita Vishwa Vidyapeetham | 3 IEEE Publications
+- 🌐 Check out my portfolio [here](https://aniket126.github.io/portfolio/johndoe/public_html/index.html)
+- 🤝 Open to collaborating on backend infrastructure, developer tooling, and applied AI projects
+- 🙃 Fun fact: **I laugh obnoxiously when I am not supposed to**
+- 📫 Reach me at **mishraaniket522@gmail.com** | Pronouns: He/Him/His
  
 
 <h3 align="left">Connect with me:</h3>
